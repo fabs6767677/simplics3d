@@ -1,0 +1,126 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Simplics</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#000;
+    color:#fff;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+}
+
+.container{
+    max-width:700px;
+}
+
+.logo{
+    font-size:4rem;
+    font-weight:900;
+    letter-spacing:3px;
+    margin-bottom:20px;
+}
+
+.tagline{
+    font-size:1.2rem;
+    color:#aaa;
+    margin-bottom:40px;
+}
+
+.coming-soon{
+    font-size:3rem;
+    font-weight:bold;
+    margin-bottom:20px;
+}
+
+.description{
+    color:#ccc;
+    line-height:1.6;
+    margin-bottom:40px;
+}
+
+.button{
+    display:inline-block;
+    padding:15px 35px;
+    border:2px solid #fff;
+    color:#fff;
+    text-decoration:none;
+    border-radius:50px;
+    transition:0.3s;
+}
+
+.button:hover{
+    background:#fff;
+    color:#000;
+}
+
+.footer{
+    margin-top:60px;
+    color:#666;
+    font-size:0.9rem;
+}
+
+@media(max-width:600px){
+
+    .logo{
+        font-size:2.5rem;
+    }
+
+    .coming-soon{
+        font-size:2rem;
+    }
+
+    .tagline{
+        font-size:1rem;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="logo">SIMPLICS</div>
+
+    <div class="tagline">
+        Simple products. Satisfying design.
+    </div>
+
+    <div class="coming-soon">
+        COMING SOON
+    </div>
+
+    <div class="description">
+        We're building products that focus on simplicity,
+        quality, and everyday satisfaction.
+        <br><br>
+        Our first product is currently in development.
+    </div>
+
+    <a href="#" class="button">Coming Soon</a>
+
+    <div class="footer">
+        © 2026 Simplics
+    </div>
+
+</div>
+
+</body>
+</html>
+```
